@@ -46,7 +46,7 @@ docker run -d -p 8080:80 --name aaha-cafe aaha-cafe
 
 Open in your browser:
 
-http://localhost:8080
+http://localhost:8081
 
 ## Stop the Container
 
